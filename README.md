@@ -12,65 +12,10 @@ Estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**, com foco e
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
-<img src="./assets/section-stack.svg" alt="02 Tech Stack" width="100%">
+<img src="./assets/panel-stack.svg" alt="02 Tech Stack: Front-end (HTML, CSS, JavaScript, TypeScript, React, Next.js, Bootstrap), Back-end (Node.js, C#, .NET, Python, FastAPI), Dados (MySQL, PostgreSQL, Supabase, SQLite, MongoDB), Ferramentas (Git, GitHub, Vercel, Figma, Postman, VS Code) e Mainframe (COBOL, JCL, CICS, DB2, VSAM, Hercules TK5)" width="100%">
 
-<br>
+<img src="./assets/panel-stats.svg" alt="03 GitHub Stats: estatísticas, linguagens mais usadas e sequência de contribuições de davisantanadev" width="100%">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap&theme=dark" alt="Front-end: HTML, CSS, JavaScript, TypeScript, React, Next.js, Bootstrap"><br>
-<sub><b>Front-end</b></sub>
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=nodejs,cs,dotnet,python,fastapi&theme=dark" alt="Back-end: Node.js, C#, .NET, Python, FastAPI"><br>
-<sub><b>Back-end</b></sub>
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,sqlite,mongodb&theme=dark" alt="Dados: MySQL, PostgreSQL, Supabase, SQLite, MongoDB"><br>
-<sub><b>Dados</b></sub>
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman,vscode&theme=dark" alt="Ferramentas: Git, GitHub, Vercel, Figma, Postman, VS Code"><br>
-<sub><b>Ferramentas</b></sub>
-
-<br>
-
-<img src="./assets/mainframe-icons.svg" alt="COBOL, JCL, CICS, DB2, VSAM, Hercules TK5"><br>
-<sub><b>Mainframe</b></sub>
-
-<br>
-
-<img src="./assets/divider.svg" alt="" width="100%">
-
-<img src="./assets/section-stats.svg" alt="03 GitHub Stats" width="100%">
-
-<br>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=davisantanadev&show_icons=true&hide_border=true&bg_color=0a0f1c&title_color=58a6ff&icon_color=2f81f7&text_color=e6edf3&include_all_commits=true" alt="Estatísticas do GitHub">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davisantanadev&layout=compact&hide_border=true&bg_color=0a0f1c&title_color=58a6ff&text_color=e6edf3" alt="Linguagens mais usadas">
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=davisantanadev&hide_border=true&background=0A0F1C&ring=2F81F7&fire=7DD3FC&currStreakLabel=58A6FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Sequência de contribuições">
-
-<br>
-
-<br>
-
-<img src="./assets/section-contact.svg" alt="04 Contato" width="100%">
-
-<br>
-
-<a href="https://davisantanadev.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0a0f1c?style=for-the-badge&logo=netlify&logoColor=58a6ff&labelColor=0a0f1c" alt="Portfólio"></a>
-<a href="https://github.com/davisantanadev"><img src="https://img.shields.io/badge/GitHub-0a0f1c?style=for-the-badge&logo=github&logoColor=58a6ff&labelColor=0a0f1c" alt="GitHub"></a>
-
-<br><br>
-
-> _"Tecnologia não é sobre código, é sobre resolver problemas reais com clareza, lógica e eficiência."_
-
-<br>
-
-<img src="./assets/outro.gif" alt="Cena noturna animada com pétalas de sakura" width="100%">
+<a href="https://davisantanadev.netlify.app"><img src="./assets/panel-contact.svg" alt="04 Contato: portfólio davisantanadev.netlify.app, citação sobre resolver problemas reais com clareza, lógica e eficiência, e cena noturna com sakura" width="100%"></a>
 
 </div>
