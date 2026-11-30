@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-labelledby="t d">
+<title id="t">Divisor</title><desc id="d">Linha azul com gradiente, losangos e a palavra katakana デベロッパー (desenvolvedor).</desc>
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="24" rx="10" fill="#0a0f1c"/>
+<rect x="40" y="11.5" width="1120" height="1" fill="url(#l)"/>
+<rect x="520" y="0" width="160" height="24" fill="#0a0f1c"/>
+<path d="M534 12l4-4 4 4-4 4z" fill="#7dd3fc"/><path d="M658 12l4-4 4 4-4 4z" fill="#7dd3fc"/>
+<text x="600" y="16" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="11" letter-spacing="3" fill="#58a6ff">デベロッパー</text>
+</svg>
