@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Davi Santana — Full-Stack Developer" width="100%">
-
-<img src="./assets/intro.svg" alt="Full-Stack Developer · COBOL + Mainframe ⇄ .NET + Web · Construindo coisas reais com código · Belo Horizonte, MG" width="100%">
+<img src="./assets/header.svg" alt="Davi Santana — Full-Stack Developer. Full-Stack Developer · COBOL + Mainframe ⇄ .NET + Web · Construindo coisas reais com código · Belo Horizonte, MG" width="100%">
 
 <img src="./assets/section-about.svg" alt="01 Sobre mim" width="100%">
 
@@ -78,8 +76,6 @@ Estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**, com foco e
 > _"Tecnologia não é sobre código, é sobre resolver problemas reais com clareza, lógica e eficiência."_
 
 <br>
-
-<img src="./assets/footer.svg" alt="コードで問題を解決する" width="100%">
 
 <img src="./assets/outro.gif" alt="Cena noturna animada com pétalas de sakura" width="100%">
 
