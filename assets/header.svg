@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
 <title id="t">Davi Santana</title>
-<desc id="d">Banner: Davi Santana, Full-Stack Developer, Mainframe e Modern Stack. PUC Minas ADS, Belo Horizonte MG. Fundo escuro com lua azul, kanji decorativo e pétalas de sakura.</desc>
+<desc id="d">Banner: Davi Santana, Full-Stack Developer, Mainframe e Modern Stack. PUC Minas ADS, Belo Horizonte MG. Fundo escuro com kanji decorativo e pétalas de sakura.</desc>
 <style>
 .m{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
 .s{font-family:'Segoe UI',system-ui,-apple-system,sans-serif}
@@ -9,13 +9,10 @@
 @keyframes fall{0%{transform:translate(0,-40px) rotate(0)}100%{transform:translate(-90px,380px) rotate(300deg)}}
 .cur{animation:blink 1.1s steps(1) infinite}
 @keyframes blink{50%{fill-opacity:0}}
-.glow{animation:pulse 6s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.6}}
-@media (prefers-reduced-motion:reduce){.p,.cur,.glow{animation:none}}
+@media (prefers-reduced-motion:reduce){.p,.cur{animation:none}}
 </style>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070d"/><stop offset="1" stop-color="#0a0f1c"/></linearGradient>
-<radialGradient id="mg" cx=".5" cy=".5" r=".5"><stop offset=".55" stop-color="#58a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></radialGradient>
 <linearGradient id="sl" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".5"/></linearGradient>
 <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2f81f7" stroke-opacity=".08"/></pattern>
 <path id="pt" d="M0-9C6-9 9-2 5 6C3 9 1 7 0 5C-1 7-3 9-5 6C-9-2-6-9 0-9Z"/>
@@ -25,10 +22,6 @@
 <g stroke="url(#sl)" stroke-width="1.2" fill="none">
 <path d="M520 340L760 0"/><path d="M600 340L820 40"/><path d="M700 340L900 70"/><path d="M430 340L600 100"/><path d="M880 340L1040 120"/><path d="M1000 340L1130 160"/><path d="M360 300L470 140"/>
 </g>
-<circle class="glow" cx="930" cy="130" r="130" fill="url(#mg)"/>
-<circle cx="930" cy="130" r="70" fill="#0a0f1c" stroke="#7dd3fc" stroke-width="1.5"/>
-<circle cx="930" cy="130" r="64" fill="#58a6ff" fill-opacity=".14"/>
-<circle cx="912" cy="116" r="14" fill="#2f81f7" fill-opacity=".25"/><circle cx="948" cy="148" r="9" fill="#2f81f7" fill-opacity=".22"/><circle cx="925" cy="156" r="5" fill="#2f81f7" fill-opacity=".2"/>
 <g class="s" font-size="84" font-weight="700" fill="#58a6ff" fill-opacity=".16" text-anchor="middle">
 <text x="1110" y="85">開</text><text x="1110" y="180">発</text><text x="1110" y="275">者</text>
 </g>

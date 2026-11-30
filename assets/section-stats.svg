@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-labelledby="t d">
-<title id="t">04 GitHub Stats</title><desc id="d">Título de seção: GitHub Stats (統計).</desc>
+<title id="t">03 GitHub Stats</title><desc id="d">Título de seção: GitHub Stats (統計).</desc>
 <defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs>
 <rect width="900" height="56" rx="10" fill="#0a0f1c"/>
-<text x="4" y="37" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18" fill="#58a6ff">04</text>
+<text x="4" y="37" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18" fill="#58a6ff">03</text>
 <text x="46" y="38" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="700" fill="#e6edf3">GitHub Stats</text>
 <text x="280" y="36" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" letter-spacing="2" fill="#58a6ff" fill-opacity=".6">統計</text>
 <rect x="332" y="27" width="550" height="1.5" fill="url(#l)"/>

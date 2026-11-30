@@ -8,7 +8,6 @@
 
 <br>
 
-<a href="https://github.com/davisantanadev?tab=followers"><img src="https://img.shields.io/github/followers/davisantanadev?style=flat-square&logo=github&label=followers&labelColor=0a0f1c&color=2f81f7" alt="Seguidores no GitHub"></a>
 <img src="https://img.shields.io/badge/Belo%20Horizonte%2C%20MG-2f81f7?style=flat-square&logo=googlemaps&logoColor=white&label=local&labelColor=0a0f1c" alt="Localização: Belo Horizonte, MG">
 
 <br><br>
@@ -18,17 +17,6 @@
 </div>
 
 Estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**, com foco em desenvolvimento **full stack**. Tenho experiência prática com **COBOL, DB2, CICS e JCL** em mainframe (Hercules TK5) e com **JavaScript/Node.js, C#/.NET, React/Next.js e SQL/Supabase**. Gosto de ligar o legado ao moderno: APIs, integração entre sistemas e interfaces bem acabadas, com código organizado e versionado em Git.
-
-```ts
-const davi = {
-  role: "Full-Stack Developer (em formação)",
-  base: "Belo Horizonte, MG — PUC Minas (ADS)",
-  stack: ["COBOL", "JS/TS", "C#/.NET", "React/Next.js", "SQL"],
-  focus: "APIs, integração legado ⇄ moderno e interfaces responsivas",
-  currently: ["ReveLux-WebSite", "StudioClips", "GraficaSimapel"],
-  mode: "shounen grind — cada commit é um treino",
-};
-```
 
 <div align="center">
 
@@ -67,75 +55,11 @@ const davi = {
 <br>
 <sub><b>Mainframe</b></sub>
 
-<br><br>
-
-<img src="./assets/section-projects.svg" alt="03 Projetos" width="100%">
-
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/davisantanadev/GraficaSimapel">GraficaSimapel</a></b><br>
-      Sistema web de gestão para gráfica: clientes, pedidos, estoque, financeiro e controle de acesso. Projeto em grupo.<br>
-      <sub><code>Next.js 16</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Supabase</code></sub><br>
-      <sub><a href="https://grafica-simapel.vercel.app">Deploy</a> · <a href="https://youtu.be/hRZD3I23bxE">Demo em vídeo</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/davisantanadev/ReveLux-WebSite">ReveLux-WebSite</a></b><br>
-      Loja virtual de moda feminina com catálogo, sacola, favoritos e painel admin.<br>
-      <sub><code>HTML/CSS/JS</code> · <code>Supabase</code> · <code>Vercel</code> · testes e LGPD</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/davisantanadev/StudioClips">StudioClips</a></b><br>
-      App Windows que monitora lives, escolhe com IA o melhor trecho e gera cortes verticais.<br>
-      <sub><code>Python</code> · <code>FastAPI</code> · <code>FFmpeg</code> · <code>OpenCV</code> · <code>Groq (Whisper/LLM)</code></sub><br>
-      <sub><a href="https://github.com/davisantanadev/StudioClips/releases/latest">Download</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/davisantanadev/API-TrabalhoPratico">API-TrabalhoPratico</a></b><br>
-      Locadora de veículos: API REST ASP.NET Core 8 com front em React.<br>
-      <sub><code>C#</code> · <code>EF Core</code> · <code>SQLite</code> · <code>React 19</code> · <code>Vite</code> · <code>Swagger</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/davisantanadev/legacy-client-modernization">legacy-client-modernization</a></b><br>
-      API ASP.NET Core 8 que consulta e atualiza clientes por meio de um componente COBOL legado.<br>
-      <sub><code>C#</code> · <code>GnuCOBOL</code> · <code>MySQL</code> · <code>xUnit</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/davisantanadev/Huddle">Huddle</a></b><br>
-      Landing page bilíngue PT/EN do app Huddle, com animações.<br>
-      <sub><code>HTML/CSS/JS</code> · <code>GSAP</code> · <code>ScrollTrigger</code> · <code>Lenis</code></sub>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary>🗂️ Arquivo mainframe &amp; acadêmico</summary>
-
-<br>
-
-- [mainframe-to-mysql-bridge](https://github.com/davisantanadev/mainframe-to-mysql-bridge): batch COBOL-74 no TK5 com ponte Python → MySQL via ODBC
-- [cics-cliente-system](https://github.com/davisantanadev/cics-cliente-system): transação CICS + BMS + VSAM
-- [cobol-bank-transaction-processor](https://github.com/davisantanadev/cobol-bank-transaction-processor): match/merge de transações
-- [CobolBankingProcessor](https://github.com/davisantanadev/CobolBankingProcessor)
-- [POO_Grafos](https://github.com/davisantanadev/POO_Grafos): árvore geradora mínima com Prim em C#
-- [StudioDoCorpo](https://github.com/davisantanadev/StudioDoCorpo)
-- [E-commerce_G2](https://github.com/davisantanadev/E-commerce_G2)
-
-</details>
-
-<div align="center">
-
 <br>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
-<img src="./assets/section-stats.svg" alt="04 GitHub Stats" width="100%">
+<img src="./assets/section-stats.svg" alt="03 GitHub Stats" width="100%">
 
 <br>
 
@@ -150,7 +74,7 @@ const davi = {
 
 <br>
 
-<img src="./assets/section-contact.svg" alt="05 Contato" width="100%">
+<img src="./assets/section-contact.svg" alt="04 Contato" width="100%">
 
 <br>
 
