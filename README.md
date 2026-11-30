@@ -2,15 +2,7 @@
 
 <img src="./assets/header.svg" alt="Davi Santana — Full-Stack Developer" width="100%">
 
-<a href="https://github.com/davisantanadev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=600&height=40&lines=Full-Stack+Developer;COBOL+%2B+Mainframe+%E2%87%84+.NET+%2B+Web;Construindo+coisas+reais+com+c%C3%B3digo" alt="Full-Stack Developer · COBOL + Mainframe ⇄ .NET + Web · Construindo coisas reais com código">
-</a>
-
-<br>
-
-<img src="https://img.shields.io/badge/Belo%20Horizonte%2C%20MG-2f81f7?style=flat-square&logo=googlemaps&logoColor=white&label=local&labelColor=0a0f1c" alt="Localização: Belo Horizonte, MG">
-
-<br><br>
+<img src="./assets/intro.svg" alt="Full-Stack Developer · COBOL + Mainframe ⇄ .NET + Web · Construindo coisas reais com código · Belo Horizonte, MG" width="100%">
 
 <img src="./assets/section-about.svg" alt="01 Sobre mim" width="100%">
 
@@ -87,6 +79,8 @@ Estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**, com foco e
 
 <br>
 
-<img src="./assets/footer.svg" alt="コードで問題を解決する — resolver problemas reais com clareza, lógica e eficiência" width="100%">
+<img src="./assets/footer.svg" alt="コードで問題を解決する" width="100%">
+
+<img src="./assets/outro.gif" alt="Cena noturna animada com pétalas de sakura" width="100%">
 
 </div>
