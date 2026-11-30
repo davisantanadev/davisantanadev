@@ -342,7 +342,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="73.53"
+          width="74.43"
           height="8"
           fill="#3572A5"
         />
@@ -350,9 +350,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="73.53"
+          x="74.43"
           y="0"
-          width="70.85"
+          width="70.48"
           height="8"
           fill="#f1e05a"
         />
@@ -360,9 +360,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="144.38"
+          x="144.91000000000003"
           y="0"
-          width="36.95"
+          width="36.76"
           height="8"
           fill="#7355dd"
         />
@@ -370,9 +370,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="181.32999999999998"
+          x="181.67000000000002"
           y="0"
-          width="30.52"
+          width="30.37"
           height="8"
           fill="#663399"
         />
@@ -380,9 +380,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="211.85"
+          x="212.04000000000002"
           y="0"
-          width="29.23"
+          width="29.09"
           height="8"
           fill="#e34c26"
         />
@@ -390,9 +390,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="241.07999999999998"
+          x="241.13000000000002"
           y="0"
-          width="18.92"
+          width="18.869999999999997"
           height="8"
           fill="#3178c6"
         />
@@ -403,42 +403,42 @@
     <g class="c2-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        Python 29.41%
+        Python 29.77%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="c2-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        JavaScript 28.34%
+        JavaScript 28.19%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c2-stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        C# 14.78%
+        C# 14.70%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="c2-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        CSS 12.21%
+        CSS 12.15%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="c2-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        HTML 11.69%
+        HTML 11.63%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c2-stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        TypeScript 3.57%
+        TypeScript 3.55%
       </text>
     </g>
   </g></g>
