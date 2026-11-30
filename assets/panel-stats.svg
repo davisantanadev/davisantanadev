@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-labelledby="pt-t pt-d"><title id="pt-t">03 GitHub Stats</title><desc id="pt-d">Painel de estatísticas do GitHub: stats, linguagens mais usadas e sequência de contribuições.</desc><rect width="1200" height="627" rx="10" fill="#0a0f1c"/><defs><linearGradient id="pt-l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs><text x="28" y="49" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18" fill="#58a6ff">03</text><text x="70" y="50" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="700" fill="#e6edf3">GitHub Stats</text><text x="304" y="48" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" letter-spacing="2" fill="#58a6ff" fill-opacity=".6">統計</text><rect x="356" y="39" width="800" height="1.5" fill="url(#pt-l)"/><path d="M1168 40l4-4 4 4-4 4z" fill="#7dd3fc"/><svg x="81.45" y="76.00" width="607.10" height="253.50" viewBox="0 0 467 195" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="758" viewBox="0 0 1200 758" role="img" aria-labelledby="pt-t pt-d"><title id="pt-t">03 GitHub Stats</title><desc id="pt-d">Painel de estatísticas do GitHub: stats, linguagens mais usadas e sequência de contribuições.</desc><rect width="1200" height="758" rx="10" fill="#0a0f1c"/><g transform="scale(1.25)"><defs><linearGradient id="pt-l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs><text x="28" y="49" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18" fill="#58a6ff">03</text><text x="70" y="50" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="700" fill="#e6edf3">GitHub Stats</text><text x="304" y="48" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" letter-spacing="2" fill="#58a6ff" fill-opacity=".6">統計</text><rect x="356" y="39" width="560" height="1.5" fill="url(#pt-l)"/><path d="M928 40l4-4 4 4-4 4z" fill="#7dd3fc"/></g><svg x="16.75" y="82.00" width="700.50" height="292.50" viewBox="0 0 467 195" fill="none">
         <title id="c1-titleId">Davi Santana's GitHub Stats, Rank: C</title>
         <desc id="c1-descId">Total Stars Earned: 8, Total Commits  : 150, Total PRs: 3, Total Issues: 0, Contributed to (last year): 1</desc>
         <style>
@@ -219,7 +219,7 @@
     </svg>
   
         </g>
-      </svg><svg x="728.55" y="95.50" width="390.00" height="214.50" viewBox="0 0 300 165" fill="none">
+      </svg><svg x="733.25" y="104.50" width="450.00" height="247.50" viewBox="0 0 300 165" fill="none">
         <title id="c2-titleId"></title>
         <desc id="c2-descId"></desc>
         <style>
@@ -342,7 +342,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="74.43"
+          width="73.53"
           height="8"
           fill="#3572A5"
         />
@@ -350,9 +350,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="74.43"
+          x="73.53"
           y="0"
-          width="70.48"
+          width="70.85"
           height="8"
           fill="#f1e05a"
         />
@@ -360,9 +360,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="144.91000000000003"
+          x="144.38"
           y="0"
-          width="36.76"
+          width="36.95"
           height="8"
           fill="#7355dd"
         />
@@ -370,9 +370,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="181.67000000000002"
+          x="181.32999999999998"
           y="0"
-          width="30.37"
+          width="30.52"
           height="8"
           fill="#663399"
         />
@@ -380,9 +380,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="212.04000000000002"
+          x="211.85"
           y="0"
-          width="29.09"
+          width="29.23"
           height="8"
           fill="#e34c26"
         />
@@ -390,9 +390,9 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="241.13000000000002"
+          x="241.07999999999998"
           y="0"
-          width="18.869999999999997"
+          width="18.92"
           height="8"
           fill="#3178c6"
         />
@@ -403,42 +403,42 @@
     <g class="c2-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        Python 29.77%
+        Python 29.41%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="c2-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        JavaScript 28.19%
+        JavaScript 28.34%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c2-stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        C# 14.70%
+        C# 14.78%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="c2-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        CSS 12.15%
+        CSS 12.21%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="c2-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        HTML 11.63%
+        HTML 11.69%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c2-stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        TypeScript 3.55%
+        TypeScript 3.57%
       </text>
     </g>
   </g></g>
@@ -447,7 +447,7 @@
     </svg>
   
         </g>
-      </svg><svg x="278.25" y="349.50" width="643.50" height="253.50" viewBox="0 0 495 195">
+      </svg><svg x="154.50" y="390.50" width="891.00" height="351.00" viewBox="0 0 495 195">
         <style>
             @keyframes c3-currstreak {
                 0% { font-size: 3px; opacity: 0.2; }

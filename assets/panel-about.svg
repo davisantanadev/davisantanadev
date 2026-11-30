@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">01 Sobre mim</title><desc id="d">Sobre mim (自己紹介). Estudante de Análise e Desenvolvimento de Sistemas na PUC Minas, com foco em desenvolvimento full stack. Tenho experiência prática com COBOL, DB2, CICS e JCL em mainframe (Hercules TK5) e com JavaScript/Node.js, C#/.NET, React/Next.js e SQL/Supabase. Gosto de ligar o legado ao moderno: APIs, integração entre sistemas e interfaces bem acabadas, com código organizado e versionado em Git.</desc>
+<defs><linearGradient id="title-line" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient>
+<linearGradient id="foot-line" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs>
+<style>.pl{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;font-size:21px;fill:#c9d1d9}</style>
+<rect width="1200" height="330" rx="10" fill="#0a0f1c"/>
+<g transform="translate(28,14)">
+<text x="4" y="37" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18" fill="#58a6ff">01</text>
+<text x="46" y="38" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="700" fill="#e6edf3">Sobre mim</text>
+<text x="233" y="36" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" letter-spacing="2" fill="#58a6ff" fill-opacity=".6">自己紹介</text>
+<rect x="319" y="27" width="819" height="1.5" fill="url(#title-line)"/>
+<path d="M1144 28l4-4 4 4-4 4z" fill="#7dd3fc"/>
+</g>
+<text class="pl" x="32" y="112" xml:space="preserve">Estudante de <tspan font-weight="700" fill="#e6edf3">Análise e Desenvolvimento de Sistemas na PUC Minas</tspan>, com foco em</text>
+<text class="pl" x="32" y="146" xml:space="preserve">desenvolvimento <tspan font-weight="700" fill="#58a6ff">full stack</tspan>. Tenho experiência prática com <tspan font-weight="700" fill="#e6edf3">COBOL, DB2, CICS e JCL</tspan> em mainframe</text>
+<text class="pl" x="32" y="180" xml:space="preserve">(Hercules TK5) e com <tspan font-weight="700" fill="#e6edf3">JavaScript/Node.js, C#/.NET, React/Next.js e SQL/Supabase</tspan>. Gosto de ligar</text>
+<text class="pl" x="32" y="214" xml:space="preserve">o <tspan font-weight="700" fill="#58a6ff">legado ao moderno</tspan>: APIs, integração entre sistemas e interfaces bem acabadas, com código</text>
+<text class="pl" x="32" y="248" xml:space="preserve">organizado e versionado em Git.</text>
+<rect x="60" y="296" width="1080" height="1" fill="url(#foot-line)"/>
+<rect x="520" y="284" width="160" height="24" fill="#0a0f1c"/>
+<path d="M534 296l4-4 4 4-4 4z" fill="#7dd3fc"/><path d="M658 296l4-4 4 4-4 4z" fill="#7dd3fc"/>
+<text x="600" y="300" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="11" letter-spacing="3" fill="#58a6ff">デベロッパー</text>
+</svg>

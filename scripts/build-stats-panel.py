@@ -17,11 +17,13 @@ USER = "davisantanadev"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "panel-stats.svg")
 
 W = 1200
-PAD = 24
-GAP = 40
-SCALE = 1.3
+PAD = 16
+GAP = 16
+SCALE = 1.5
+STREAK_SCALE = 1.8
+TITLE_SCALE = 1.25
 BG = "#0a0f1c"
-TITLE_H = 56
+TITLE_H = int(56 * TITLE_SCALE)
 
 STATS_BASE = (
     "https://github-readme-stats.vercel.app/api?username=%s&show_icons=true&hide_border=true"
@@ -115,13 +117,14 @@ def build():
     sizes = {}
     for name in ("stats", "langs", "streak"):
         cards[name] = split_card(get_card(name))
-        sizes[name] = (cards[name][1] * SCALE, cards[name][2] * SCALE)
+        k = STREAK_SCALE if name == "streak" else SCALE
+        sizes[name] = (cards[name][1] * k, cards[name][2] * k)
 
-    top = TITLE_H + 20
+    top = TITLE_H + 12
     row1_h = max(sizes["stats"][1], sizes["langs"][1])
     row1_w = sizes["stats"][0] + GAP + sizes["langs"][0]
     x0 = (W - row1_w) / 2
-    row2_y = top + row1_h + 20
+    row2_y = top + row1_h + 16
     H = int(round(row2_y + sizes["streak"][1] + PAD))
 
     layout = {
@@ -133,23 +136,25 @@ def build():
     for name, (p, x, y) in layout.items():
         inner, w, h, vb, fill = cards[name]
         fa = ' fill="%s"' % fill if fill else ""
+        k = STREAK_SCALE if name == "streak" else SCALE
         parts.append(
             '<svg x="%.2f" y="%.2f" width="%.2f" height="%.2f" viewBox="%s"%s>%s</svg>'
-            % (x, y, w * SCALE, h * SCALE, vb, fa, scope(inner, p))
+            % (x, y, w * k, h * k, vb, fa, scope(inner, p))
         )
 
     mono = "'JetBrains Mono','Fira Code',Consolas,monospace"
     sans = "'Segoe UI',system-ui,-apple-system,sans-serif"
-    line_w = W - 44 - 356
+    TW = W / TITLE_SCALE
+    line_w = int(TW - 44 - 356)
     title = (
-        '<defs><linearGradient id="pt-l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/>'
+        '<g transform="scale(%s)"><defs><linearGradient id="pt-l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/>'
         '<stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs>'
         '<text x="28" y="49" font-family="%s" font-size="18" fill="#58a6ff">03</text>'
         '<text x="70" y="50" font-family="%s" font-size="28" font-weight="700" fill="#e6edf3">GitHub Stats</text>'
         '<text x="304" y="48" font-family="%s" font-size="15" letter-spacing="2" fill="#58a6ff" fill-opacity=".6">統計</text>'
         '<rect x="356" y="39" width="%d" height="1.5" fill="url(#pt-l)"/>'
-        '<path d="M%d 40l4-4 4 4-4 4z" fill="#7dd3fc"/>'
-        % (mono, sans, sans, line_w, W - 32)
+        '<path d="M%d 40l4-4 4 4-4 4z" fill="#7dd3fc"/></g>'
+        % (TITLE_SCALE, mono, sans, sans, line_w, int(TW - 32))
     )
     svg = (
         '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
