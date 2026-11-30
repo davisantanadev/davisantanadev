@@ -36,13 +36,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas na PUC Minas**, com foco e
 
 <br>
 
-<img src="https://img.shields.io/badge/COBOL-0a0f1c?style=for-the-badge&labelColor=0a0f1c" alt="COBOL">
-<img src="https://img.shields.io/badge/JCL-0a0f1c?style=for-the-badge&labelColor=0a0f1c" alt="JCL">
-<img src="https://img.shields.io/badge/CICS-0a0f1c?style=for-the-badge&labelColor=0a0f1c" alt="CICS">
-<img src="https://img.shields.io/badge/DB2-0a0f1c?style=for-the-badge&labelColor=0a0f1c" alt="DB2">
-<img src="https://img.shields.io/badge/VSAM-0a0f1c?style=for-the-badge&labelColor=0a0f1c" alt="VSAM">
-<img src="https://img.shields.io/badge/Hercules%20TK5-0a0f1c?style=for-the-badge&labelColor=0a0f1c" alt="Hercules TK5">
-<br>
+<img src="./assets/mainframe-icons.svg" alt="COBOL, JCL, CICS, DB2, VSAM, Hercules TK5"><br>
 <sub><b>Mainframe</b></sub>
 
 <br>
