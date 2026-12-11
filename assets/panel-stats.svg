@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="758" viewBox="0 0 1200 758" role="img" aria-labelledby="pt-t pt-d"><title id="pt-t">03 GitHub Stats</title><desc id="pt-d">Painel de estatísticas do GitHub: stats, linguagens mais usadas e sequência de contribuições.</desc><rect width="1200" height="758" rx="10" fill="#0a0f1c"/><g transform="scale(1.25)"><defs><linearGradient id="pt-l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs><text x="28" y="49" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18" fill="#58a6ff">03</text><text x="70" y="50" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="700" fill="#e6edf3">GitHub Stats</text><text x="304" y="48" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" letter-spacing="2" fill="#58a6ff" fill-opacity=".6">統計</text><rect x="356" y="39" width="560" height="1.5" fill="url(#pt-l)"/><path d="M928 40l4-4 4 4-4 4z" fill="#7dd3fc"/></g><svg x="16.75" y="82.00" width="700.50" height="292.50" viewBox="0 0 467 195" fill="none">
-        <title id="c1-titleId">Davi Santana's GitHub Stats, Rank: C</title>
-        <desc id="c1-descId">Total Stars Earned: 8, Total Commits  : 153, Total PRs: 3, Total Issues: 0, Contributed to (last year): 1</desc>
+        <title id="c1-titleId">Davi Santana's GitHub Stats, Rank: C+</title>
+        <desc id="c1-descId">Total Stars Earned: 8, Total Commits  (last year) : 193, Total PRs: 22, Total Issues: 0, Contributed to (last year): 1</desc>
         <style>
           .c1-header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -64,7 +64,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 221.15990132833105;
+        stroke-dashoffset: 194.05979058135236;
       }
     }
   
@@ -134,7 +134,7 @@
         <g class="c1-rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C
+          C+
         </text>
       
         </g>
@@ -162,13 +162,13 @@
       <path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"/>
     </svg>
   
-      <text class="c1-stat c1-bold" x="25" y="12.5">Total Commits:</text>
+      <text class="c1-stat c1-bold" x="25" y="12.5">Total Commits (last year):</text>
       <text
         class="c1-stat c1-bold"
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >153</text>
+      >193</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c1-stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -183,7 +183,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >3</text>
+      >22</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="c1-stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -342,47 +342,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="74.46"
-          height="8"
-          fill="#3572A5"
-        />
-      
-        <rect
-          mask="url(#c2-rect-mask)"
-          data-testid="lang-progress"
-          x="74.46"
-          y="0"
-          width="70.47"
-          height="8"
-          fill="#f1e05a"
-        />
-      
-        <rect
-          mask="url(#c2-rect-mask)"
-          data-testid="lang-progress"
-          x="144.93"
-          y="0"
-          width="36.76"
-          height="8"
-          fill="#7355dd"
-        />
-      
-        <rect
-          mask="url(#c2-rect-mask)"
-          data-testid="lang-progress"
-          x="181.69"
-          y="0"
-          width="30.36"
-          height="8"
-          fill="#663399"
-        />
-      
-        <rect
-          mask="url(#c2-rect-mask)"
-          data-testid="lang-progress"
-          x="212.05"
-          y="0"
-          width="29.08"
+          width="116.15"
           height="8"
           fill="#e34c26"
         />
@@ -390,55 +350,95 @@
         <rect
           mask="url(#c2-rect-mask)"
           data-testid="lang-progress"
-          x="241.13"
+          x="116.15"
           y="0"
-          width="18.869999999999997"
+          width="63.09"
           height="8"
           fill="#3178c6"
+        />
+      
+        <rect
+          mask="url(#c2-rect-mask)"
+          data-testid="lang-progress"
+          x="179.24"
+          y="0"
+          width="29.84"
+          height="8"
+          fill="#f1e05a"
+        />
+      
+        <rect
+          mask="url(#c2-rect-mask)"
+          data-testid="lang-progress"
+          x="209.08"
+          y="0"
+          width="21.27"
+          height="8"
+          fill="#3572A5"
+        />
+      
+        <rect
+          mask="url(#c2-rect-mask)"
+          data-testid="lang-progress"
+          x="230.35000000000002"
+          y="0"
+          width="10.5"
+          height="8"
+          fill="#7355dd"
+        />
+      
+        <rect
+          mask="url(#c2-rect-mask)"
+          data-testid="lang-progress"
+          x="240.85000000000002"
+          y="0"
+          width="19.15"
+          height="8"
+          fill="#663399"
         />
       
       
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="c2-stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        Python 29.78%
+        HTML 46.46%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="c2-stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        JavaScript 28.19%
+        TypeScript 25.23%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c2-stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#7355dd" />
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        C# 14.70%
+        JavaScript 11.94%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="c2-stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        CSS 12.15%
+        Python 8.51%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="c2-stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        HTML 11.63%
+        C# 4.20%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c2-stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='c2-lang-name'>
-        TypeScript 3.55%
+        CSS 3.66%
       </text>
     </g>
   </g></g>
@@ -481,7 +481,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(82.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e6edf3' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: c3-fadein 0.5s linear forwards 0.6s'>
-                        356
+                        444
                     </text>
                 </g>
 
@@ -510,7 +510,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(247.5, 145)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#8b949e' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: c3-fadein 0.5s linear forwards 0.9s'>
-                        Nov 26 - Nov 30
+                        Dec 10
                     </text>
                 </g>
 
@@ -527,7 +527,7 @@
                 <!-- Current Streak big number -->
                 <g transform='translate(247.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e6edf3' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: c3-currstreak 0.6s linear forwards'>
-                        5
+                        1
                     </text>
                 </g>
 
@@ -536,7 +536,7 @@
                 <!-- Longest Streak big number -->
                 <g transform='translate(412.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e6edf3' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: c3-fadein 0.5s linear forwards 1.2s'>
-                        7
+                        9
                     </text>
                 </g>
 
@@ -550,7 +550,7 @@
                 <!-- Longest Streak range -->
                 <g transform='translate(412.5, 114)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#8b949e' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: c3-fadein 0.5s linear forwards 1.4s'>
-                        Oct 22 - Oct 28
+                        Nov 26 - Dec 4
                     </text>
                 </g>
             </g>
