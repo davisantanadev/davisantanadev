@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="758" viewBox="0 0 1200 758" role="img" aria-labelledby="pt-t pt-d"><title id="pt-t">03 GitHub Stats</title><desc id="pt-d">Painel de estatísticas do GitHub: stats, linguagens mais usadas e sequência de contribuições.</desc><rect width="1200" height="758" rx="10" fill="#0a0f1c"/><g transform="scale(1.25)"><defs><linearGradient id="pt-l" x1="0" x2="1"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></linearGradient></defs><text x="28" y="49" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18" fill="#58a6ff">03</text><text x="70" y="50" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="700" fill="#e6edf3">GitHub Stats</text><text x="304" y="48" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" letter-spacing="2" fill="#58a6ff" fill-opacity=".6">統計</text><rect x="356" y="39" width="560" height="1.5" fill="url(#pt-l)"/><path d="M928 40l4-4 4 4-4 4z" fill="#7dd3fc"/></g><svg x="16.75" y="82.00" width="700.50" height="292.50" viewBox="0 0 467 195" fill="none">
         <title id="c1-titleId">Davi Santana's GitHub Stats, Rank: C+</title>
-        <desc id="c1-descId">Total Stars Earned: 8, Total Commits  : 205, Total PRs: 22, Total Issues: 0, Contributed to (last year): 1</desc>
+        <desc id="c1-descId">Total Stars Earned: 8, Total Commits  (last year) : 199, Total PRs: 22, Total Issues: 0, Contributed to (last year): 1</desc>
         <style>
           .c1-header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -64,7 +64,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 205.48997805472595;
+        stroke-dashoffset: 193.27568087100505;
       }
     }
   
@@ -162,13 +162,13 @@
       <path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"/>
     </svg>
   
-      <text class="c1-stat c1-bold" x="25" y="12.5">Total Commits:</text>
+      <text class="c1-stat c1-bold" x="25" y="12.5">Total Commits (last year):</text>
       <text
         class="c1-stat c1-bold"
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >205</text>
+      >199</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="c1-stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -481,7 +481,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(82.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e6edf3' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: c3-fadein 0.5s linear forwards 0.6s'>
-                        451
+                        460
                     </text>
                 </g>
 
@@ -510,7 +510,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(247.5, 145)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#8b949e' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: c3-fadein 0.5s linear forwards 0.9s'>
-                        Dec 20
+                        Dec 21
                     </text>
                 </g>
 
@@ -527,7 +527,7 @@
                 <!-- Current Streak big number -->
                 <g transform='translate(247.5, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e6edf3' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: c3-currstreak 0.6s linear forwards'>
-                        0
+                        1
                     </text>
                 </g>
 
